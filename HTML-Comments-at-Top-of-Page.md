@@ -1,16 +1,29 @@
 # Before you comment
 
-Best practices require that the first line be the doctype.
-    `<!DOCTYPE html>`
-Linux programs expect the first line to be the doctype and IE will jump into Quirks Mode if comments appear before the doctype.
+### Best practices require that the first line be the doctype.
+``` html
+  <!DOCTYPE html>
+```
+
+* Linux programs expect the first line to be the doctype.
+* Old IE will jump into Quirks Mode if comments appear before the doctype.
+* My Go programs expect it to be the first line of a valid HTML file.
+* Old programmers expect it to be the first line.
 
 # Where you comment
 
-Browsers start by loading the first 1K of the file and looking for `<meta charset="utf-8" />` and if it does not see it, it may use the locale settings or misinterpret a Unicode symbol. So I recommend placing you comments after this line.
+### Browsers start by loading the first 1K of the file and looking for 
+``` html
+  <meta charset="utf-8" />
+```
+* If it does not see it, it may use the locale settings 
+* or misinterpret a Unicode symbol. 
+
+So I recommend placing your comments after this line.
 
 # What to comment
 
-You should have the filename, copyright notice, author, date, for, and description.
+### You should have the filename, copyright notice, author, date, for, and description.
 ```html
 <!doctype html>
 <html lang="en-US">
@@ -46,4 +59,10 @@ You should have the filename, copyright notice, author, date, for, and descripti
 </head>
 
 ```
-This example complies with the Davsk℠ HTML Style Guide.
+This example complies with the Davsk℠ HTML Style Guide. 
+
+The MIT license is one of the more popular license on GitHub. Davsk℠ uses the ISC License, Dasa.cc uses the BSD-2 clause license. Your license is your personal choice. You may wish to consult with your own family attorney for specific legal advice.
+
+***
+
+@comaldave
