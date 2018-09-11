@@ -1,0 +1,14 @@
+# Ruby
+* [https://rubyinstaller.org/](https://rubyinstaller.org/)
+* Use UTF-8 as default external encoding.
+* Run `ridk install` on the last installer page to initialize it.
+* Commands for Windows PowerShell
+``` bash
+gem update --system
+gem install compass
+cd <myproject>
+compass create --bare --sass-dir "SCSS" --css-dir "CSS" --javascripts-dir "Scripts"
+```
+_Note: Values indicated by <> are placeholders. Change them to suit your needs._
+
+
