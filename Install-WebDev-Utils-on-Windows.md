@@ -13,4 +13,9 @@ compass create --bare --sass-dir "SCSS" --css-dir "CSS" --javascripts-dir "Scrip
 ```
 _Note: Values indicated by <> are placeholders. Change them to suit your needs._
 
+## Run compass in project directory before starting WebStorm
+``` bash
+cd <myproject>
+compass watch
+```
 
