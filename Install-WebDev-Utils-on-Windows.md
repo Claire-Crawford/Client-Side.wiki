@@ -2,6 +2,8 @@
 * [https://rubyinstaller.org/](https://rubyinstaller.org/)
 * Use UTF-8 as default external encoding.
 * Run `ridk install` on the last installer page to initialize it.
+
+# Compass
 * Commands for Windows PowerShell
 ``` bash
 gem update --system
