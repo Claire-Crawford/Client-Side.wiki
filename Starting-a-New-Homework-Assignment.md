@@ -19,6 +19,10 @@ _Note <##> refers to the homework assignment number, as in HW03._
 * Prepare ToDo list on Issue for this assignment listing all HTMLElements by Id that will be referenced by JavaScript and all classes that will be styled and all functions defined by your flowchart assigning unique descriptive names. 
   * You should check off each item when it is completed and has been committed to VCS.
 # Open project in WebStorm
+* Ctrl-Alt-S Settings for Project. We need to document these when you start your next project. On another page.
+  * Settings for TypeScript
+  * Settings for Compass
+  * Settings for GitHub
 * Create your HTML file.
   * Try to include all required HTMLElements required for your design. Make sure al IDs are unique. Make sure all required classes have be specified. 
   * Validate the file.
