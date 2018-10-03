@@ -6,6 +6,7 @@ cd HW<##>
 md docs
 md docs\submit
 compass create --sass-dir "SCSS" --css-dir "CSS" --javascripts-dir "Scripts"
+md Scripts 
 ```
 _Note <##> refers to the homework assignment number, as in HW03._
 * Download all instructions and files from the professor to the **docs** directory.
