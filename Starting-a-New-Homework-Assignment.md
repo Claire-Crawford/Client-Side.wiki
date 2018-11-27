@@ -50,6 +50,11 @@ function doSomething {
   * Validate you file.
 * Do a complete code review, get other programmers to look at your code, print it out and bring to class to discuss with your professor, you may get ideas on better ways of doing things.
 # Deliver Your Product
+```
+mklink /h index.html .\..\index.html 
+mklink /h example.js .\..\Scripts\example.js
+mklink /h standard.css .\..\CSS\standard.css
+```
 * Place all files that must be submitted to your professor in the docs/submit directory, verify they are all correct, check them off your ToDo list. Then upload your homework.
 
 # Commentary
